@@ -1,0 +1,19 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.0
+Build-Jdk-Spec: 17
+Specification-Title: Delta Code Coverage Review Plugin
+Specification-Version: 1.0
+Implementation-Title: Delta Code Coverage Review Plugin
+Implementation-Version: 1.0-SNAPSHOT
+Group-Id: io.example
+Short-Name: delta-coverage-review-plugin
+Long-Name: Delta Code Coverage Review Plugin
+Plugin-Version: 1.0-SNAPSHOT (private-08/09/2025 17:18-anani)
+Hudson-Version: 2.361.4
+Jenkins-Version: 2.361.4
+Plugin-Dependencies: git:5.0.0
+Plugin-Developers: 
+Support-Dynamic-Loading: true
+Plugin-ScmUrl: https://github.com/jenkinsci/plugin-pom/delta-coverage-re
+ view-plugin
+
