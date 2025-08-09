@@ -1,0 +1,1 @@
+Running tests for io.example:delta-coverage-review-plugin:1.0-SNAPSHOT

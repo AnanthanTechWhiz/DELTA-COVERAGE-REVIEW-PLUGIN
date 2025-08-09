@@ -1,0 +1,64 @@
+Aug 09, 2025 5:17:57 PM org.jvnet.hudson.test.WarExploder explode
+INFO: Exploding C:\Users\anani\.m2\repository\org\jenkins-ci\main\jenkins-war\2.361.4\jenkins-war-2.361.4.war into D:\Projects\Development\Jenkins-plugin\delta-coverage-review-plugin\target\jenkins-for-test
+Aug 09, 2025 5:18:00 PM org.eclipse.jetty.server.handler.ContextHandler setContextPath
+WARNING: Empty contextPath
+Aug 09, 2025 5:18:00 PM org.eclipse.jetty.server.Server doStart
+INFO: jetty-10.0.13; built: 2022-12-07T20:13:20.134Z; git: 1c2636ea05c0ca8de1ffd6ca7f3a98ac084c766d; jvm 17.0.2+8-86
+Aug 09, 2025 5:18:00 PM org.eclipse.jetty.webapp.StandardDescriptorProcessor visitServlet
+INFO: NO JSP Support for /, did not find org.eclipse.jetty.jsp.JettyJspServlet
+Aug 09, 2025 5:18:00 PM org.eclipse.jetty.server.session.DefaultSessionIdManager doStart
+INFO: Session workerName=node0
+Aug 09, 2025 5:18:00 PM org.eclipse.jetty.server.handler.ContextHandler doStart
+INFO: Started o.e.j.w.WebAppContext@537c8c7e{Jenkins v2.361.4,/,file:///D:/Projects/Development/Jenkins-plugin/delta-coverage-review-plugin/target/jenkins-for-test/,AVAILABLE}{D:\Projects\Development\Jenkins-plugin\delta-coverage-review-plugin\target\jenkins-for-test}
+Aug 09, 2025 5:18:00 PM org.eclipse.jetty.server.AbstractConnector doStart
+INFO: Started ServerConnector@3e48e859{HTTP/1.1, (http/1.1)}{localhost:53646}
+Aug 09, 2025 5:18:00 PM org.eclipse.jetty.server.Server doStart
+INFO: Started Server@41c204a0{STARTING}[10.0.13,sto=0] @3857ms
+Aug 09, 2025 5:18:00 PM jenkins.InitReactorRunner$1 onAttained
+INFO: Started initialization
+Aug 09, 2025 5:18:04 PM hudson.PluginManager considerDetachedPlugin
+INFO: Loading a detached plugin as a dependency: C:\Users\anani\AppData\Local\Temp\jenkins11185450689790974224\plugins\javax-activation-api.jpi
+Aug 09, 2025 5:18:04 PM hudson.PluginManager considerDetachedPlugin
+INFO: Loading a detached plugin as a dependency: C:\Users\anani\AppData\Local\Temp\jenkins11185450689790974224\plugins\javax-mail-api.jpi
+Aug 09, 2025 5:18:05 PM hudson.PluginManager considerDetachedPlugin
+INFO: Loading a detached plugin as a dependency: C:\Users\anani\AppData\Local\Temp\jenkins11185450689790974224\plugins\sshd.jpi
+Aug 09, 2025 5:18:05 PM jenkins.InitReactorRunner$1 onAttained
+INFO: Listed all plugins
+Aug 09, 2025 5:18:05 PM jenkins.bouncycastle.api.BouncyCastlePlugin start
+INFO: D:\Projects\Development\Jenkins-plugin\delta-coverage-review-plugin\target\tmp\j h11175610095515913110\plugins\bouncycastle-api\WEB-INF\optional-lib not found; for non RealJenkinsRule this is fine and can be ignored.
+Aug 09, 2025 5:18:07 PM jenkins.InitReactorRunner$1 onAttained
+INFO: Prepared all plugins
+Aug 09, 2025 5:18:07 PM jenkins.InitReactorRunner$1 onAttained
+INFO: Started all plugins
+Aug 09, 2025 5:18:07 PM jenkins.InitReactorRunner$1 onAttained
+INFO: Augmented all extensions
+Aug 09, 2025 5:18:08 PM jenkins.InitReactorRunner$1 onAttained
+INFO: System config loaded
+Aug 09, 2025 5:18:08 PM jenkins.InitReactorRunner$1 onAttained
+INFO: System config adapted
+Aug 09, 2025 5:18:08 PM jenkins.InitReactorRunner$1 onAttained
+INFO: Loaded all jobs
+Aug 09, 2025 5:18:08 PM jenkins.InitReactorRunner$1 onAttained
+INFO: Configuration for all jobs updated
+Aug 09, 2025 5:18:08 PM jenkins.InitReactorRunner$1 onAttained
+INFO: Completed initialization
+Aug 09, 2025 5:18:08 PM org.eclipse.jetty.server.Server doStart
+INFO: jetty-10.0.13; built: 2022-12-07T20:13:20.134Z; git: 1c2636ea05c0ca8de1ffd6ca7f3a98ac084c766d; jvm 17.0.2+8-86
+Aug 09, 2025 5:18:08 PM org.eclipse.jetty.server.session.DefaultSessionIdManager doStart
+INFO: Session workerName=node0
+Aug 09, 2025 5:18:08 PM org.eclipse.jetty.server.handler.ContextHandler doStart
+INFO: Started o.e.j.s.ServletContextHandler@51d387d3{/,null,AVAILABLE}
+Aug 09, 2025 5:18:08 PM org.eclipse.jetty.server.AbstractConnector doStart
+INFO: Started ServerConnector@534180a2{HTTP/1.1, (http/1.1)}{0.0.0.0:53651}
+Aug 09, 2025 5:18:08 PM org.eclipse.jetty.server.Server doStart
+INFO: Started Server@21505815{STARTING}[10.0.13,sto=0] @11724ms
+Aug 09, 2025 5:18:22 PM org.eclipse.jetty.server.Server doStop
+INFO: Stopped Server@41c204a0{STOPPING}[10.0.13,sto=0]
+Aug 09, 2025 5:18:22 PM org.eclipse.jetty.server.AbstractConnector doStop
+INFO: Stopped ServerConnector@3e48e859{HTTP/1.1, (http/1.1)}{localhost:0}
+Aug 09, 2025 5:18:22 PM org.eclipse.jetty.server.handler.ContextHandler doStop
+INFO: Stopped o.e.j.w.WebAppContext@537c8c7e{Jenkins v2.361.4,/,file:///D:/Projects/Development/Jenkins-plugin/delta-coverage-review-plugin/target/jenkins-for-test/,STOPPED}{D:\Projects\Development\Jenkins-plugin\delta-coverage-review-plugin\target\jenkins-for-test}
+Aug 09, 2025 5:18:22 PM hudson.lifecycle.Lifecycle onStatusUpdate
+INFO: Stopping Jenkins
+Aug 09, 2025 5:18:22 PM hudson.lifecycle.Lifecycle onStatusUpdate
+INFO: Jenkins stopped

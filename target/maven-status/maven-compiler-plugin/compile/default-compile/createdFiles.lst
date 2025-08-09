@@ -1,0 +1,7 @@
+io\incipere\deltacoverage\DeltaCoverageCalculator.class
+io\incipere\deltacoverage\DeltaCoverageStep.class
+io\incipere\deltacoverage\DeltaCoverageStepExecution.class
+io\incipere\deltacoverage\DeltaCoverageStep.stapler
+io\incipere\deltacoverage\CoverageReportParser.class
+META-INF\services\annotations\org.jenkinsci.Symbol
+io\incipere\deltacoverage\GitDiffHelper.class
